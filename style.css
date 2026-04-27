@@ -1,0 +1,69 @@
+/* Seletor de tag para a página com cor de fundo pastel */
+body {
+    background-color: #f0fdfa; /* Um tom de azul/verde pastel */
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 2vw;
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    width: 95%;
+    max-width: 1000px;
+    background-color: #c4edea; /* Fundo do container do relatório */
+    padding: 2em;
+}
+
+/* Estilo para o título com font-size relativo */
+h2 {
+    text-align: center;
+    color: #333;
+    font-size: 1.5rem; /* Relativo ao tamanho da fonte raiz */
+    margin-bottom: 1em;
+}
+
+/* Seletor para a tabela conforme as instruções */
+table {
+    border: 1px solid #ccc;
+    border-collapse: collapse; /* Borda simples, não dupla */
+    margin: 0;
+    padding: 0;
+    width: 100%; /* Unidade relativa: ocupa toda a largura disponível */
+    table-layout: fixed; /* Propriedade solicitada para controle de layout */
+    background-color: #fff;
+}
+
+/* Seletor aninhado para as linhas da tabela */
+table tbody tr {
+    background-color: #f8f8f8;
+    border: 1px solid #ddd;
+    margin-bottom: 0.5em; /* Espaçamento externo relativo */
+}
+
+/* Seletor aninhado para células (cabeçalho e corpo) - Alinhamento centralizado */
+table th, table td {
+    border: 1px solid #ccc;
+    padding: 0.8em;
+    text-align: center;
+    word-wrap: break-word; /* Garante que o texto não quebre o layout */
+}
+
+/* Seletor aninhado para as linhas de cabeçalho (th) */
+table thead th {
+    font-size: 0.9rem; /* Unidade de medida relativa */
+    text-transform: uppercase; /* Letras em maiúsculas */
+    color: #444;
+}
+
+/* Ajuste para telas muito pequenas (Celular - Figura 1) */
+@media screen and (max-width: 480px) {
+    h2 {
+        font-size: 1.2rem;
+    }
+    
+    table th, table td {
+        font-size: 0.8rem;
+        padding: 0.5em;
+    }
+}
